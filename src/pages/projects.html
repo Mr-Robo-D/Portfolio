@@ -1,189 +1,461 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meus Projetos - Danilo Pereira</title>
-    <link rel="stylesheet" href="../styles/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- Adicionando Slick Carousel -->
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    <title>Projetos — Danilo Pereira de Lima</title>
+    <meta name="description" content="Arquivo completo de projetos de Segurança da Informação, IA Aplicada, Python, Back-end, Cloud e IoT de Danilo Pereira de Lima.">
 
-</head>
-<body>
-    <div class="container">
-        <header class="project-header">
-            <h1>Meus Projetos</h1>
-            <a href="../../index.html" class="btn back-btn">
-                <i class="fas fa-arrow-left"></i> Voltar ao Início
-            </a>
-        </header>
-        
-        <div class="projects-grid">
-            <!-- Projeto 1 -->
-            <div class="project-card">
-                <div class="project-carousel">
-                    <div><img src="../assets/images/e-1.png" alt="E-commerce de Livraria"></div>
-                    <div><img src="../assets/images/e-2.png" alt="E-commerce de Livraria"></div>
-                    <div><img src="../assets/images/e-3.png" alt="E-commerce de Livraria"></div>
-                </div>
-                <div class="project-content">
-                    <h3>Engenharia de Software - E-commerce de Livraria</h3>
-                    <p class="project-description">Análise e design de uma Aplicação Web de E-commerce de Livraria</p>
-                    <div class="project-footer">
-                        <a href="projeto1.html" class="btn">Ver mais detalhes</a>
-                    </div>
-                </div>
-            </div>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1117'/%3E%3Cpath d='M32 10L50 18v14c0 11.2-7.6 19.6-18 22-10.4-2.4-18-10.8-18-22V18L32 10z' fill='none' stroke='%2322D3EE' stroke-width='4'/%3E%3Ccircle cx='32' cy='31' r='5' fill='%2322D3EE'/%3E%3C/svg%3E">
 
-            <!-- Projeto 2 -->
-            <div class="project-card">
-                <div class="project-carousel">
-                    <div><img src="../assets/images/kindle1.png" alt="Clone Kindle"></div>
-                    <div><img src="../assets/images/kindle2.png" alt="Clone Kindle"></div>
-                    <div><img src="../assets/images/kindle3.png" alt="Clone Kindle"></div>
-                </div>
-                <div class="project-content">
-                    <h3>Clone Kindle</h3>
-                    <p class="project-description">Clone da pagina inicial do Kindle feito em React Native</p>
-                    <div class="project-footer">
-                        <a href="projeto2.html" class="btn">Ver mais detalhes</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Projeto 3 -->
-            <div class="project-card">
-                <div class="project-carousel">
-                    <div><img src="../assets/images/loja1.jpg" alt="Loja de Brinquedos"></div>
-                    <div><img src="../assets/images/loja2.jpg" alt="Loja de Brinquedos"></div>
-                    <div><img src="../assets/images/loja3.jpg" alt="Loja de Brinquedos"></div>
-                </div>
-                <div class="project-content">
-                    <h3>Loja de Brinquedo</h3>
-                    <p class="project-description">Criando um CRUD básico em uma aplicação Java utilizando Spring Boot</p>
-                    <div class="project-footer">
-                        <a href="projeto3.html" class="btn">Ver mais detalhes</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Projeto 4 -->
-            <div class="project-card">
-                <div class="project-carousel">
-                    <div><img src="../assets/images/eventao1.png" alt="Eventão App"></div>
-                    <div><img src="../assets/images/eventao2.png" alt="Eventão App"></div>
-                    <div><img src="../assets/images/eventao3.png" alt="Eventão App"></div>
-                </div>
-                <div class="project-content">
-                    <h3>Eventao</h3>
-                    <p class="project-description">Eventão é um app de gerenciamento de eventos, com a proposta de facilitar a dinâmica, frenquência e controle do deus participantes.</p>
-                    <div class="project-footer">
-                        <a href="projeto4.html" class="btn">Ver mais detalhes</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Projeto 5 -->
-            <div class="project-card">
-                <div class="project-carousel">
-                    <div><img src="../assets/images/Iot1.png" alt="Snake ESP32"></div>
-                    <div><img src="../assets/images/Iot2.png" alt="Snake ESP32"></div>
-                    <div><img src="../assets/images/Iot3.png" alt="Snake ESP32"></div>
-                </div>
-                <div class="project-content">
-                    <h3>Snake - ESP32</h3>
-                    <p class="project-description">Projeto do popular game "snake" rodando e um dispositivo ESP32, no qual se comunica a uma pagina HTML para fazer atualização de pontos e guardando o resultado na plataforma "ThingSpeak" para futuras consultas.</p>
-                    <div class="project-footer">
-                        <a href="projeto5.html" class="btn">Ver mais detalhes</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Projeto 6 -->
-              <div class="project-card">
-                 <div class="project-carousel">
-                     <div><img src="../assets/images/Board.jpg" alt="Board de Tarefas"></div>
-
-                 </div>
-                 <div class="project-content">
-                     <h3>Board de Tarefas</h3>
-                     <p class="project-description">Aplicação Java com persistência via JDBC, MySQL e Liquibase.</p>
-                     <div class="project-footer">
-                         <a href="projeto6.html" class="btn">Ver mais detalhes</a>
-                     </div>
-                 </div>
-              </div>
-
-              <!-- Projeto 7 -->
-              <div class="project-card">
-                 <div class="project-carousel">
-                     <div><img src="../assets/images/API.jpg" alt="API com Padrões de Projeto"></div>
-
-                 </div>
-                 <div class="project-content">
-                     <h3>API com Padrões de Projeto</h3>
-                     <p class="project-description">API REST com Spring Boot 3, Java 17 e banco de dados H2.</p>
-                     <div class="project-footer">
-                         <a href="projeto7.html" class="btn">Ver mais detalhes</a>
-                     </div>
-                 </div>
-              </div>
-
-              <!-- Projeto 8 -->
-              <div class="project-card">
-                 <div class="project-carousel">
-                     <div><img src="../assets/images/Sudoku.jpg" alt="Jogo de Sudoku"></div>
-                 </div>
-                 <div class="project-content">
-                     <h3>Jogo de Sudoku</h3>
-                     <p class="project-description">Aplicação Java de Sudoku com geração e validação de tabuleiros.</p>
-                     <div class="project-footer">
-                         <a href="projeto8.html" class="btn">Ver mais detalhes</a>
-                     </div>
-                 </div>
-              </div>
-
-            <!-- Projeto 9 -->
-            <div class="project-card">
-                <div class="project-carousel">
-                    <div><img src="https://github.com/Mr-Robo-D/Servico-AWS-Abstergo/raw/main/img/abstergo-arquitetura.png" alt="Migração para AWS"></div>
-                </div>
-                <div class="project-content">
-                    <h3>Migração de Infraestrutura para AWS</h3>
-                    <p class="project-description">Relatório de migração de infraestrutura para a nuvem da AWS (S3, RDS, EC2).</p>
-                    <div class="project-footer">
-                        <a href="projeto9.html" class="btn">Ver mais detalhes</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Projeto 10 -->
-
-        </div>
-        <!-- fecha .projects-grid -->
-    </div>
-    <!-- fecha .container -->
-
-    <!-- Carrossel -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
     <script>
-        $(document).ready(function(){
-            $('.project-carousel').slick({
-                dots: true,
-                infinite: true,
-                speed: 300,
-                slidesToShow: 1,
-                adaptiveHeight: true,
-                autoplay: true,
-                autoplaySpeed: 3000,
-                arrows: true,
-                prevArrow: '<button type="button" class="slick-prev"><i class="fas fa-chevron-left"></i></button>',
-                nextArrow: '<button type="button" class="slick-next"><i class="fas fa-chevron-right"></i></button>'
-            });
-        });
+        (function () {
+            try {
+                var saved = localStorage.getItem('portfolio-theme');
+                document.documentElement.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
     </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body data-i18n-page="projects">
+    <a class="skip-link" href="#main-content" data-i18n="nav.skip">Ir para o conteúdo</a>
+
+    <header class="site-nav">
+        <div class="container nav-inner">
+            <a href="../../index.html" class="nav-brand">
+                <span class="nav-brand-mark" aria-hidden="true">DL</span>
+                <span>Danilo Lima</span>
+            </a>
+
+            <nav aria-label="Navegação principal">
+                <ul class="nav-links" id="nav-links">
+                    <li><a class="nav-link" href="../../index.html" data-i18n="nav.home">Início</a></li>
+                    <li><a class="nav-link is-active" href="projects.html" data-i18n="nav.projects">Projetos</a></li>
+                    <li><a class="nav-link" href="../../index.html#skills" data-i18n="nav.skills">Stack</a></li>
+                    <li><a class="nav-link" href="../../index.html#contact" data-i18n="nav.contact">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-controls">
+                <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+                    <button type="button" class="lang-btn" data-lang="pt-BR" aria-pressed="true">PT</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <button type="button" class="icon-btn" id="theme-toggle" aria-pressed="false" data-i18n-aria="nav.themeLabel" aria-label="Alternar tema claro e escuro">
+                    <i class="fas fa-sun" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="icon-btn nav-menu-btn" id="nav-menu-btn" aria-expanded="false" aria-controls="nav-links" data-i18n-aria="nav.menuLabel" aria-label="Abrir menu de navegação">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="container" style="padding-top:3.5rem; padding-bottom:4.5rem;">
+        <div class="section-head">
+            <div>
+                <span class="section-kicker" data-i18n="archive.kicker">Arquivo Técnico</span>
+                <h1 class="section-title" data-i18n="archive.title">Projetos &amp; Estudos</h1>
+                <p class="section-subtitle" data-i18n="archive.subtitle">
+                    Os 3 estudos recentes em Segurança/IA/Python seguidos pelo acervo acadêmico de Java, Kotlin, AWS, IoT e Mobile.
+                </p>
+            </div>
+            <a href="../../index.html" class="btn btn-secondary btn-sm">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                <span data-i18n="nav.home">Início</span>
+            </a>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar" role="group" aria-label="Filtrar projetos por categoria">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="archive.filterAll">Todos</button>
+            <button type="button" class="filter-btn" data-filter="sec-ai" aria-pressed="false" data-i18n="archive.filterSecAI">Segurança &amp; IA</button>
+            <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false" data-i18n="archive.filterBackend">Back-end &amp; APIs</button>
+            <button type="button" class="filter-btn" data-filter="cloud-iot" aria-pressed="false" data-i18n="archive.filterCloudIoT">Cloud &amp; IoT</button>
+            <button type="button" class="filter-btn" data-filter="mobile-web" aria-pressed="false" data-i18n="archive.filterMobileWeb">Mobile &amp; Web</button>
+        </div>
+
+        <div class="projects-grid">
+            <!-- NEW 1: LocalAI Gateway -->
+            <article class="project-card" data-category="sec-ai backend">
+                <div class="project-media">
+                    <img src="../assets/images/localai-gateway.jpg" alt="LocalAI Gateway" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category" data-i18n="proj.localai.cat">Segurança &amp; IA</span>
+                        <span class="status-badge is-wip" data-i18n="proj.statusWip">Em estudo / construção</span>
+                    </div>
+                    <h3>LocalAI Gateway</h3>
+                    <p class="project-summary" data-i18n="proj.localai.summary">
+                        API em FastAPI + Pydantic + PostgreSQL/pgvector em Docker, integrando RAG, MCP, Webhooks/WebSockets e controles de segurança baseados no OWASP API Top 10.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">pgvector</span>
+                        <span class="tag">MCP</span>
+                        <span class="tag">OWASP</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="localai-gateway.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewCase">Ver arquitetura</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- NEW 2: Media Pipeline -->
+            <article class="project-card" data-category="sec-ai backend">
+                <div class="project-media">
+                    <img src="../assets/images/media-pipeline.jpg" alt="Pipeline de Inventário e Otimização de Mídia" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category" data-i18n="proj.media.cat">Python &amp; Automação</span>
+                        <span class="status-badge is-done" data-i18n="proj.statusLocal">Concluído · Uso local</span>
+                    </div>
+                    <h3 data-i18n="proj.media.title">Pipeline de Inventário e Otimização de Mídia</h3>
+                    <p class="project-summary" data-i18n="proj.media.summary">
+                        CLI modular em Python com SQLite (modo WAL), inspeção via ffprobe e processamento local para catalogação segura e transcodificação AV1 acelerada por GPU.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Python</span>
+                        <span class="tag">SQLite WAL</span>
+                        <span class="tag">ffprobe</span>
+                        <span class="tag">AV1 GPU</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="media-pipeline.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewCase">Ver arquitetura</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- NEW 3: Offline OCR -->
+            <article class="project-card" data-category="sec-ai">
+                <div class="project-media">
+                    <img src="../assets/images/offline-ocr.jpg" alt="Workflow Offline de IA e OCR" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category" data-i18n="proj.ocr.cat">IA Local &amp; Privacidade</span>
+                        <span class="status-badge is-done" data-i18n="proj.statusLocal">Concluído · Uso local</span>
+                    </div>
+                    <h3 data-i18n="proj.ocr.title">Workflow Offline de IA &amp; OCR</h3>
+                    <p class="project-summary" data-i18n="proj.ocr.summary">
+                        Integração local entre Ollama, Model Context Protocol (MCP) e Obsidian para indexação, extração de texto e organização documental sem envio de dados à nuvem.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Ollama</span>
+                        <span class="tag">MCP</span>
+                        <span class="tag">OCR</span>
+                        <span class="tag">Obsidian</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="offline-ocr.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewCase">Ver arquitetura</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Legacy 9: AWS Migration -->
+            <article class="project-card" data-category="cloud-iot">
+                <div class="project-media">
+                    <img src="../assets/images/aws-abstergo.png" alt="Migração de Infraestrutura para AWS" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category">Cloud</span>
+                        <span class="status-badge is-archive" data-i18n="proj.statusArchive">Acervo acadêmico</span>
+                    </div>
+                    <h3 data-pt="Migração de Infraestrutura para AWS" data-en="Infrastructure Migration to AWS">Migração de Infraestrutura para AWS</h3>
+                    <p class="project-summary" data-pt="Relatório de migração de infraestrutura para a nuvem da AWS (S3, RDS, EC2)." data-en="Infrastructure migration report targeting AWS cloud services (S3, RDS, EC2).">
+                        Relatório de migração de infraestrutura para a nuvem da AWS (S3, RDS, EC2).
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">AWS</span>
+                        <span class="tag">EC2</span>
+                        <span class="tag">S3</span>
+                        <span class="tag">RDS</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="projeto9.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewDetails">Ver detalhes</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Legacy 7: Spring Patterns API -->
+            <article class="project-card" data-category="backend">
+                <div class="project-media">
+                    <img src="../assets/images/API.jpg" alt="API com Padrões de Projeto" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category">Back-end</span>
+                        <span class="status-badge is-archive" data-i18n="proj.statusArchive">Acervo acadêmico</span>
+                    </div>
+                    <h3 data-pt="API com Padrões de Projeto" data-en="REST API with Design Patterns">API com Padrões de Projeto</h3>
+                    <p class="project-summary" data-pt="API REST com Spring Boot 3, Java 17 e banco de dados H2 aplicando padrões GoF." data-en="REST API built with Spring Boot 3, Java 17, and H2 database applying GoF design patterns.">
+                        API REST com Spring Boot 3, Java 17 e banco de dados H2 aplicando padrões GoF.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Java 17</span>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">REST</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="projeto7.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewDetails">Ver detalhes</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Legacy 6: Board de Tarefas -->
+            <article class="project-card" data-category="backend">
+                <div class="project-media">
+                    <img src="../assets/images/Board.jpg" alt="Board de Tarefas" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category">Back-end</span>
+                        <span class="status-badge is-archive" data-i18n="proj.statusArchive">Acervo acadêmico</span>
+                    </div>
+                    <h3 data-pt="Board de Tarefas" data-en="Task Board">Board de Tarefas</h3>
+                    <p class="project-summary" data-pt="Aplicação Java com persistência via JDBC, MySQL e migrações com Liquibase." data-en="Java application with JDBC persistence, MySQL, and Liquibase database migrations.">
+                        Aplicação Java com persistência via JDBC, MySQL e migrações com Liquibase.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Java</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Liquibase</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="projeto6.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewDetails">Ver detalhes</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Legacy 5: Snake ESP32 -->
+            <article class="project-card" data-category="cloud-iot">
+                <div class="mini-carousel">
+                    <div class="mini-carousel-track">
+                        <div class="mini-carousel-slide"><img src="../assets/images/Iot1.png" alt="Snake ESP32 tela 1" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/Iot2.png" alt="Snake ESP32 ranking" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/Iot3.png" alt="Snake ESP32 simulação" loading="lazy"></div>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category">IoT</span>
+                        <span class="status-badge is-archive" data-i18n="proj.statusArchive">Acervo acadêmico</span>
+                    </div>
+                    <h3>Snake — ESP32 &amp; ThingSpeak</h3>
+                    <p class="project-summary" data-pt="Implementação do jogo Snake em ESP32 comunicando com página HTML e armazenando pontuações no ThingSpeak." data-en="Snake game running on an ESP32 sending scores to an HTML dashboard and ThingSpeak cloud.">
+                        Implementação do jogo Snake em ESP32 comunicando com página HTML e armazenando pontuações no ThingSpeak.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">ESP32</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">ThingSpeak</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="projeto5.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewDetails">Ver detalhes</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Legacy 4: Eventão -->
+            <article class="project-card" data-category="mobile-web">
+                <div class="mini-carousel">
+                    <div class="mini-carousel-track">
+                        <div class="mini-carousel-slide"><img src="../assets/images/eventao1.png" alt="Eventão tela inicial" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/eventao2.png" alt="Eventão inscrições" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/eventao3.png" alt="Eventão QR code" loading="lazy"></div>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category">Mobile</span>
+                        <span class="status-badge is-archive" data-i18n="proj.statusArchive">Acervo acadêmico</span>
+                    </div>
+                    <h3>Eventão</h3>
+                    <p class="project-summary" data-pt="App de gerenciamento de eventos para facilitar a dinâmica, frequência e controle de participantes via QR Code e Firebase." data-en="Event management app streamlining attendance, check-ins, and participant control with QR Codes and Firebase.">
+                        App de gerenciamento de eventos para facilitar a dinâmica, frequência e controle de participantes via QR Code e Firebase.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">React Native</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">QR Code</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="projeto4.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewDetails">Ver detalhes</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Legacy 3: Loja de Brinquedos -->
+            <article class="project-card" data-category="backend">
+                <div class="mini-carousel">
+                    <div class="mini-carousel-track">
+                        <div class="mini-carousel-slide"><img src="../assets/images/loja1.jpg" alt="Loja de Brinquedos 1" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/loja2.jpg" alt="Loja de Brinquedos 2" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/loja3.jpg" alt="Loja de Brinquedos 3" loading="lazy"></div>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category">Back-end</span>
+                        <span class="status-badge is-archive" data-i18n="proj.statusArchive">Acervo acadêmico</span>
+                    </div>
+                    <h3 data-pt="Loja de Brinquedos (CRUD)" data-en="Toy Store (CRUD)">Loja de Brinquedos (CRUD)</h3>
+                    <p class="project-summary" data-pt="API CRUD em Java utilizando Spring Boot e MongoDB para gerenciamento de registros." data-en="CRUD API built with Java, Spring Boot, and MongoDB for record management.">
+                        API CRUD em Java utilizando Spring Boot e MongoDB para gerenciamento de registros.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Java</span>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="projeto3.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewDetails">Ver detalhes</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Legacy 8: Sudoku -->
+            <article class="project-card" data-category="backend">
+                <div class="project-media">
+                    <img src="../assets/images/Sudoku.jpg" alt="Jogo de Sudoku em Java" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category">Java</span>
+                        <span class="status-badge is-archive" data-i18n="proj.statusArchive">Acervo acadêmico</span>
+                    </div>
+                    <h3 data-pt="Jogo de Sudoku em Java" data-en="Java Sudoku Game">Jogo de Sudoku em Java</h3>
+                    <p class="project-summary" data-pt="Aplicação Java de Sudoku com geração e validação de tabuleiros (terminal e UI)." data-en="Java Sudoku application featuring board generation and validation (CLI and UI).">
+                        Aplicação Java de Sudoku com geração e validação de tabuleiros (terminal e UI).
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Java</span>
+                        <span class="tag">OOP</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="projeto8.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewDetails">Ver detalhes</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Legacy 1: E-commerce de Livraria -->
+            <article class="project-card" data-category="mobile-web">
+                <div class="mini-carousel">
+                    <div class="mini-carousel-track">
+                        <div class="mini-carousel-slide"><img src="../assets/images/e-1.png" alt="Diagrama de casos de uso" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/e-2.png" alt="Protótipos de interface" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/e-3.png" alt="Diagrama de classes" loading="lazy"></div>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category">Web / UML</span>
+                        <span class="status-badge is-archive" data-i18n="proj.statusArchive">Acervo acadêmico</span>
+                    </div>
+                    <h3 data-pt="E-commerce de Livraria (Análise & Design)" data-en="Bookstore E-commerce (Analysis & Design)">E-commerce de Livraria (Análise &amp; Design)</h3>
+                    <p class="project-summary" data-pt="Modelagem completa de requisitos, diagramas UML, cartões CRC e protótipos de interface." data-en="Full requirements analysis, UML diagrams, CRC cards, and interface prototypes.">
+                        Modelagem completa de requisitos, diagramas UML, cartões CRC e protótipos de interface.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">UML</span>
+                        <span class="tag">OOA/OOD</span>
+                        <span class="tag">UX</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="projeto1.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewDetails">Ver detalhes</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Legacy 2: Clone Kindle -->
+            <article class="project-card" data-category="mobile-web">
+                <div class="mini-carousel">
+                    <div class="mini-carousel-track">
+                        <div class="mini-carousel-slide"><img src="../assets/images/kindle1.png" alt="Clone Kindle tela 1" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/kindle2.png" alt="Clone Kindle tela 2" loading="lazy"></div>
+                        <div class="mini-carousel-slide"><img src="../assets/images/kindle3.png" alt="Clone Kindle tela 3" loading="lazy"></div>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-top-row">
+                        <span class="project-category">Mobile</span>
+                        <span class="status-badge is-archive" data-i18n="proj.statusArchive">Acervo acadêmico</span>
+                    </div>
+                    <h3>Clone Kindle</h3>
+                    <p class="project-summary" data-pt="Clone responsivo da página inicial do Kindle construído em React Native e Snack Expo." data-en="Responsive clone of the Kindle home screen built with React Native and Expo Snack.">
+                        Clone responsivo da página inicial do Kindle construído em React Native e Snack Expo.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">React Native</span>
+                        <span class="tag">Expo</span>
+                    </div>
+                    <div class="project-foot">
+                        <a href="projeto2.html" class="btn btn-ghost">
+                            <span data-i18n="proj.viewDetails">Ver detalhes</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <p id="archive-empty" hidden style="text-align:center; padding:3rem 0;" data-i18n="archive.empty">
+            Nenhum projeto encontrado neste filtro.
+        </p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span data-i18n="footer.rights">&copy; 2026 Danilo Pereira de Lima.</span>
+            <span data-i18n="footer.note">Feito com HTML, CSS e JS puros · PT-BR / EN</span>
+        </div>
+    </footer>
+
+    <script src="../js/i18n.js"></script>
+    <script src="../js/main.js"></script>
 </body>
 </html>

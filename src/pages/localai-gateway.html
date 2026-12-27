@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalAI Gateway — Danilo Pereira de Lima</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1117'/%3E%3Cpath d='M32 10L50 18v14c0 11.2-7.6 19.6-18 22-10.4-2.4-18-10.8-18-22V18L32 10z' fill='none' stroke='%2322D3EE' stroke-width='4'/%3E%3Ccircle cx='32' cy='31' r='5' fill='%2322D3EE'/%3E%3C/svg%3E">
+    <meta name="description" content="Estudo e construção de API gateway local em FastAPI, Pydantic e PostgreSQL/pgvector com RAG, MCP, Webhooks/WebSockets e controles OWASP API Top 10.">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('portfolio-theme');
+                document.documentElement.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header class="site-nav">
+        <div class="container nav-inner">
+            <a href="../../index.html" class="nav-brand">
+                <span class="nav-brand-mark" aria-hidden="true">DL</span>
+                <span>Danilo Lima</span>
+            </a>
+            <nav aria-label="Navegação principal">
+                <ul class="nav-links" id="nav-links">
+                    <li><a class="nav-link" href="../../index.html" data-i18n="nav.home">Início</a></li>
+                    <li><a class="nav-link" href="projects.html" data-i18n="nav.projects">Projetos</a></li>
+                    <li><a class="nav-link" href="../../index.html#contact" data-i18n="nav.contact">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="nav-controls">
+                <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+                    <button type="button" class="lang-btn" data-lang="pt-BR" aria-pressed="true">PT</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <button type="button" class="icon-btn" id="theme-toggle" aria-pressed="false" data-i18n-aria="nav.themeLabel" aria-label="Alternar tema claro e escuro">
+                    <i class="fas fa-sun" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="icon-btn nav-menu-btn" id="nav-menu-btn" aria-expanded="false" aria-controls="nav-links" data-i18n-aria="nav.menuLabel" aria-label="Abrir menu de navegação">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="case-hero">
+            <div class="case-back-row">
+                <a href="projects.html" class="btn btn-secondary btn-sm">
+                    <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                    <span data-i18n="nav.backProjects">Voltar para Projetos</span>
+                </a>
+                <span class="status-badge is-wip" data-i18n="proj.statusWip">Em estudo / construção</span>
+            </div>
+
+            <div class="case-header-grid">
+                <div>
+                    <span class="section-kicker" data-i18n="proj.localai.cat">Segurança &amp; IA</span>
+                    <h1 class="case-title">LocalAI Gateway</h1>
+                    <p class="case-lead" data-pt="Gateway de IA local projetado em FastAPI e PostgreSQL/pgvector para centralizar chamadas a LLMs, recuperação semântica (RAG), ferramentas MCP e eventos em tempo real sob controles inspirados no OWASP API Top 10." data-en="Local AI gateway designed with FastAPI and PostgreSQL/pgvector to centralize LLM requests, semantic retrieval (RAG), MCP tools, and real-time events under OWASP API Top 10-inspired controls.">
+                        Gateway de IA local projetado em FastAPI e PostgreSQL/pgvector para centralizar chamadas a LLMs, recuperação semântica (RAG), ferramentas MCP e eventos em tempo real sob controles inspirados no OWASP API Top 10.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Pydantic</span>
+                        <span class="tag">PostgreSQL / pgvector</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">RAG</span>
+                        <span class="tag">MCP</span>
+                        <span class="tag">Webhooks / WebSockets</span>
+                    </div>
+                </div>
+                <div class="case-cover">
+                    <img src="../assets/images/localai-gateway.jpg" alt="Arquitetura visual do LocalAI Gateway">
+                </div>
+            </div>
+        </section>
+
+        <div class="case-body">
+            <div class="notice-box">
+                <i class="fas fa-lock" aria-hidden="true"></i>
+                <span data-i18n="case.privateNotice">
+                    Este projeto está em desenvolvimento local / estudo contínuo e ainda não possui repositório público. Esta página documenta a arquitetura e as decisões técnicas adotadas.
+                </span>
+            </div>
+
+            <section class="case-section">
+                <h2><i class="fas fa-circle-info" aria-hidden="true"></i> <span data-i18n="case.overview">Visão Geral &amp; Motivação</span></h2>
+                <p data-pt="Ao integrar modelos locais (Ollama) com automações, ferramentas e bases vetoriais, expor cada serviço diretamente amplia a superfície de ataque e dificulta a governança de uso. O LocalAI Gateway nasce como um estudo prático para concentrar validação de entrada, roteamento, RAG, webhooks/WebSockets e auditoria em uma única camada conteinerizada." data-en="When connecting local models (Ollama) with automations, tools, and vector stores, exposing every service directly expands the attack surface and hinders governance. LocalAI Gateway is a hands-on project to centralize input validation, routing, RAG, webhooks/WebSockets, and auditing behind a single containerized layer.">
+                    Ao integrar modelos locais (Ollama) com automações, ferramentas e bases vetoriais, expor cada serviço diretamente amplia a superfície de ataque e dificulta a governança de uso. O LocalAI Gateway nasce como um estudo prático para concentrar validação de entrada, roteamento, RAG, webhooks/WebSockets e auditoria em uma única camada conteinerizada.
+                </p>
+            </section>
+
+            <section class="case-section">
+                <h2><i class="fas fa-diagram-project" aria-hidden="true"></i> <span data-i18n="case.architecture">Arquitetura Conceitual</span></h2>
+                <div class="arch-flow">
+                    <div class="arch-node">
+                        <strong>1. Edge / Auth</strong>
+                        <span data-pt="FastAPI + schemas Pydantic rígidos + políticas de rate limit e validação." data-en="FastAPI + strict Pydantic schemas + rate limiting and validation policies.">FastAPI + schemas Pydantic rígidos + políticas de rate limit e validação.</span>
+                    </div>
+                    <div class="arch-node">
+                        <strong>2. Retrieval (RAG)</strong>
+                        <span data-pt="Embeddings persistidos em PostgreSQL com extensão pgvector em container." data-en="Embeddings persisted in containerized PostgreSQL with pgvector.">Embeddings persistidos em PostgreSQL com extensão pgvector em container.</span>
+                    </div>
+                    <div class="arch-node">
+                        <strong>3. Tool Layer (MCP)</strong>
+                        <span data-pt="Orquestração controlada de ferramentas via Model Context Protocol." data-en="Controlled tool orchestration via Model Context Protocol.">Orquestração controlada de ferramentas via Model Context Protocol.</span>
+                    </div>
+                    <div class="arch-node">
+                        <strong>4. Events</strong>
+                        <span data-pt="WebSockets para streaming de respostas e Webhooks para integrações assíncronas." data-en="WebSockets for response streaming and Webhooks for async integrations.">WebSockets para streaming de respostas e Webhooks para integrações assíncronas.</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="case-two-col">
+                <section class="case-section">
+                    <h2><i class="fas fa-layer-group" aria-hidden="true"></i> <span data-i18n="case.highlights">Principais Componentes &amp; Decisões</span></h2>
+                    <ul class="case-list">
+                        <li data-pt="Contratos de entrada e saída validados estritamente com Pydantic." data-en="Input and output contracts strictly validated with Pydantic.">Contratos de entrada e saída validados estritamente com Pydantic.</li>
+                        <li data-pt="Isolamento de dependências em Docker para reprodutibilidade local." data-en="Containerized dependencies via Docker for local reproducibility.">Isolamento de dependências em Docker para reprodutibilidade local.</li>
+                        <li data-pt="Suporte planejado a múltiplos consumidores (REST, Webhooks e WebSockets)." data-en="Planned support for multiple consumers (REST, Webhooks, and WebSockets).">Suporte planejado a múltiplos consumidores (REST, Webhooks e WebSockets).</li>
+                    </ul>
+                </section>
+
+                <section class="case-section">
+                    <h2><i class="fas fa-shield-halved" aria-hidden="true"></i> <span data-i18n="case.security">Segurança, Governança &amp; Privacidade</span></h2>
+                    <ul class="case-list">
+                        <li data-pt="Estudo aplicado dos riscos do OWASP API Top 10 (autenticação, autorização por objeto e consumo excessivo)." data-en="Applied study of OWASP API Top 10 risks (auth, object-level authorization, resource consumption).">Estudo aplicado dos riscos do OWASP API Top 10 (autenticação, autorização por objeto e consumo excessivo).</li>
+                        <li data-pt="Prevenção de exposição indevida de dados em logs e respostas de erro." data-en="Preventing sensitive data leakage in logs and error responses.">Prevenção de exposição indevida de dados em logs e respostas de erro.</li>
+                        <li data-pt="Visão de FinOps e governança de IA para controle de uso de modelos." data-en="AI FinOps and governance mindset for tracking model usage.">Visão de FinOps e governança de IA para controle de uso de modelos.</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span data-i18n="footer.rights">&copy; 2026 Danilo Pereira de Lima.</span>
+            <span data-i18n="footer.note">Feito com HTML, CSS e JS puros · PT-BR / EN</span>
+        </div>
+    </footer>
+
+    <script src="../js/i18n.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
