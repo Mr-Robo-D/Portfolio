@@ -1,212 +1,620 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Primary Meta Tags -->
-    <title>Danilo Lima - Desenvolvedor Back-end Multiplataforma</title>
-    <meta name="title" content="Danilo Lima - Desenvolvedor Back-end Multiplataforma">
-    <meta name="description" content="Desenvolvedor Back-end especializado em Java, Kotlin, Spring Framework, IoT e AWS Cloud. Estudante de Desenvolvimento de Software Multiplataforma na FATEC.">
-    <meta name="keywords" content="desenvolvedor, backend, java, kotlin, spring, aws, iot, multiplataforma, fatec, portfolio">
-    <meta name="author" content="Danilo Lima">
+
+    <title>Danilo Pereira de Lima — Segurança da Informação, Python &amp; IA Aplicada</title>
+    <meta name="description" content="Analista de Segurança da Informação (Governança/CES) no Grupo Fleury. Desenvolvedor Python &amp; Multiplataforma e entusiasta de IA Aplicada (RAG, MCP e Agentes), evoluindo para operações de Cybersecurity.">
+    <meta name="author" content="Danilo Pereira de Lima">
     <meta name="robots" content="index, follow">
-    
-    <!-- Open Graph / Facebook -->
+
+    <!-- Open Graph / Social -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mr-robo-d.github.io/Portfolio/">
-    <meta property="og:title" content="Danilo Lima - Desenvolvedor Back-end Multiplataforma">
-    <meta property="og:description" content="Desenvolvedor Back-end especializado em Java, Kotlin, Spring Framework, IoT e AWS Cloud. Estudante de Desenvolvimento de Software Multiplataforma na FATEC.">
-    <meta property="og:image" content="https://mr-robo-d.github.io/Portfolio/src/assets/images/tj (1).png">
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://mr-robo-d.github.io/Portfolio/">
-    <meta property="twitter:title" content="Danilo Lima - Desenvolvedor Back-end Multiplataforma">
-    <meta property="twitter:description" content="Desenvolvedor Back-end especializado em Java, Kotlin, Spring Framework, IoT e AWS Cloud. Estudante de Desenvolvimento de Software Multiplataforma na FATEC.">
-    <meta property="twitter:image" content="https://mr-robo-d.github.io/Portfolio/src/assets/images/tj (1).png">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
-    
+    <meta property="og:title" content="Danilo Pereira de Lima — Segurança da Informação, Python &amp; IA Aplicada">
+    <meta property="og:description" content="Analista de Segurança da Informação (Governança/CES) no Grupo Fleury | Desenvolvedor Python &amp; Multiplataforma | IA Aplicada (RAG, MCP e Agentes).">
+    <meta property="og:image" content="https://mr-robo-d.github.io/Portfolio/src/assets/images/profile.png">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://mr-robo-d.github.io/Portfolio/">
+    <meta name="twitter:title" content="Danilo Pereira de Lima — Segurança da Informação, Python &amp; IA Aplicada">
+    <meta name="twitter:description" content="Analista de Segurança da Informação (Governança/CES) no Grupo Fleury | Python &amp; Multiplataforma | IA Aplicada (RAG, MCP e Agentes).">
+    <meta name="twitter:image" content="https://mr-robo-d.github.io/Portfolio/src/assets/images/profile.png">
+
+    <!-- Minimal inline SVG favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1117'/%3E%3Cpath d='M32 10L50 18v14c0 11.2-7.6 19.6-18 22-10.4-2.4-18-10.8-18-22V18L32 10z' fill='none' stroke='%2322D3EE' stroke-width='4'/%3E%3Ccircle cx='32' cy='31' r='5' fill='%2322D3EE'/%3E%3C/svg%3E">
+
+    <!-- Prevent theme flash before CSS paint -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('portfolio-theme');
+                document.documentElement.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons & Design System -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="src/styles/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <!-- Performance -->
-    <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
-    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
-    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Danilo Pereira de Lima",
+      "jobTitle": "Analista de Segurança da Informação",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Grupo Fleury"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "FATEC Itaquera"
+      },
+      "email": "mailto:danilo.lima.dev@hotmail.com",
+      "url": "https://mr-robo-d.github.io/Portfolio/",
+      "image": "https://mr-robo-d.github.io/Portfolio/src/assets/images/profile.png",
+      "sameAs": [
+        "https://github.com/Mr-Robo-D",
+        "https://www.linkedin.com/in/danilo-lima-740165123",
+        "https://www.credly.com/users/danilo-lima.c5d77b2c/badges"
+      ]
+    }
+    </script>
 </head>
-<body>
-    <!-- Cabeçalho -->
-    <header class="main-header py-4">
-        <div class="container">
-            <div class="row align-items-center justify-content-center">
-                <div class="col-auto">
-                    <div class="profile-image-frame mx-auto mb-3">
-                        <img src="src/assets/images/tj (1).png" alt="Danilo Pereira Lima" class="profile-image">
-                    </div>
+<body data-i18n-page="home">
+    <a class="skip-link" href="#main-content" data-i18n="nav.skip">Ir para o conteúdo</a>
+
+    <!-- Navigation -->
+    <header class="site-nav">
+        <div class="container nav-inner">
+            <a href="#top" class="nav-brand">
+                <span class="nav-brand-mark" aria-hidden="true">DL</span>
+                <span>Danilo Lima</span>
+            </a>
+
+            <nav aria-label="Navegação principal">
+                <ul class="nav-links" id="nav-links">
+                    <li><a class="nav-link" href="#about" data-i18n="nav.about">Sobre</a></li>
+                    <li><a class="nav-link" href="#experience" data-i18n="nav.experience">Experiência</a></li>
+                    <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Projetos</a></li>
+                    <li><a class="nav-link" href="#skills" data-i18n="nav.skills">Stack</a></li>
+                    <li><a class="nav-link" href="#education" data-i18n="nav.education">Formação</a></li>
+                    <li><a class="nav-link" href="#contact" data-i18n="nav.contact">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-controls">
+                <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+                    <button type="button" class="lang-btn" data-lang="pt-BR" aria-pressed="true">PT</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
                 </div>
-                <div class="col text-center text-md-start">
-                    <h1>Danilo Lima</h1>
-                    <p class="tagline mb-1">Desenvolvedor Back-end | Multiplataforma | Java | Kotlin | Spring Framework | IoT | AWS | Cloud</p>
-                    <p class="email mb-2"><i class="fas fa-envelope"></i> danilo.lima60@fatec.sp.gov.br</p>
-                    <div class="social-links d-flex justify-content-center justify-content-md-start gap-3 mb-2">
-                        <a href="https://github.com/Mr-Robo-D" target="_blank" class="social-link">
-                            <i class="fab fa-github"></i> GitHub/Mr-Robo-D
-                        </a>
-                        <a href="https://linkedin.com/in/danilo-lima-740165123" target="_blank" class="social-link">
-                            <i class="fab fa-linkedin"></i> LinkedIn
-                        </a>
-                        <a href="https://www.credly.com/users/danilo-lima.c5d77b2c" target="_blank" class="social-link">
-                            <i class="fas fa-certificate"></i> Credly
-                        </a>
-                    </div>
-                </div>
+                <button type="button" class="icon-btn" id="theme-toggle" aria-pressed="false" data-i18n-aria="nav.themeLabel" aria-label="Alternar tema claro e escuro">
+                    <i class="fas fa-sun" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="icon-btn nav-menu-btn" id="nav-menu-btn" aria-expanded="false" aria-controls="nav-links" data-i18n-aria="nav.menuLabel" aria-label="Abrir menu de navegação">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
             </div>
         </div>
     </header>
 
-    <main>
-        <!-- Sobre Mim -->
-        <section id="about" class="about py-4">
-            <div class="container">
-                <h2>Sobre Mim</h2>
-                <p>Sou estudante de <strong>Desenvolvimento de Software Multiplataforma</strong> pela <em>FATEC</em> (6º semestre). Tenho experiência em montagem, manutenção e reparo de computadores e estou expandindo meu conhecimento em Desenvolvimento de Software, com foco nas linguagens <strong>Python</strong>, <strong>JavaScript</strong> e <strong>Kotlin</strong>, para integração de múltiplas plataformas, como Windows, Linux, macOS, Android, iOS, Web e aplicações IoT, combinando com técnicas de Aprendizado de Máquina e Análise de Dados. Atuo como full-stack, mas com ênfase no back-end, e atualmente tenho estudado operações com DevOps e Cloud.</p>
-                <p>Trabalhei com manutenção de micros e celulares por um tempo, tendo experiência com hardwares, softwares de produtividade e sistemas operacionais. Experiências essas que me permitiram aprender muito sobre o assunto e entender melhor como funcionam os mecanismos que usamos para desenvolver aplicações. A área de Desenvolvimento foi um caminho natural, e tenho certeza de que essa visão externa, um pouco além do "apenas código", trará grandes insights para minha carreira como programador.</p>
-            </div>
-        </section>
+    <main id="main-content">
+        <!-- Hero -->
+        <section id="top" class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="hero-meta">
+                        <span data-i18n="hero.location">São Paulo, BR</span>
+                        <span class="hero-meta-sep" aria-hidden="true">/</span>
+                        <span>danilo.lima.dev@hotmail.com</span>
+                    </div>
 
-        <!-- Formação Acadêmica -->
-        <section id="education" class="education py-4">
-            <div class="container">
-                <h2><i class="fas fa-user-graduate"></i> Formação Acadêmica</h2>
-                <ul class="education-list list-group list-group-flush">
-                    <li class="list-group-item"><strong>Instituição:</strong> Faculdade de Tecnologia do Estado de São Paulo (FATEC) 
-                        <br><strong>Curso:</strong> CST em Desenvolvimento de Software Multiplataforma (Cursando 6º semestre)</li>
-                </ul>
-                <ul class="education-list list-group list-group-flush">
-                    <li class="list-group-item"><strong>Instituição:</strong> Universidade Nove de Julho (UNINOVE)
-                        <br><strong>Curso:</strong> CST em Redes de Computadores (Incompleto)</li>
-                </ul>
-            </div>
-        </section>
+                    <h1 class="hero-title">Danilo Pereira de Lima</h1>
 
-        <!-- Competências Técnicas -->
-        <section id="skills" class="skills py-4">
-            <div class="container">
-                <h2><i class="fas fa-laptop-code"></i> Competências Técnicas</h2>
-                <div class="row g-3 skills-list">
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <div class="skill-card h-100">
-                            <strong>Linguagens de Programação:</strong> Python, Kotlin, JavaScript, Java, HTML, CSS
-                        </div>
+                    <p class="hero-role" data-i18n="hero.role">
+                        Analista de Segurança da Informação (Governança/CES) · Python &amp; Multiplataforma · IA Aplicada (RAG, MCP e Agentes)
+                    </p>
+
+                    <p class="hero-summary" data-i18n="hero.summary">
+                        Atuo com governança de SI em ambiente corporativo Microsoft 365 no Grupo Fleury (CES), unindo automação em Python e arquiteturas locais de IA na evolução técnica para operações de Cybersecurity (Red, Blue e Purple Team).
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span data-i18n="hero.ctaProjects">Ver Projetos em Destaque</span>
+                            <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Entrar em Contato</a>
                     </div>
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <div class="skill-card h-100">
-                            <strong>Frameworks & Bibliotecas:</strong> Spring Boot, React, KMP, Ktor, React Native, Express.js, Flask, Jetpack Compose, Bootstrap
-                        </div>
+
+                    <div class="social-row">
+                        <a href="https://github.com/Mr-Robo-D" target="_blank" rel="noopener noreferrer" class="social-text-link">
+                            <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/danilo-lima-740165123" target="_blank" rel="noopener noreferrer" class="social-text-link">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
+                        </a>
+                        <a href="https://www.credly.com/users/danilo-lima.c5d77b2c/badges" target="_blank" rel="noopener noreferrer" class="social-text-link">
+                            <i class="fas fa-award" aria-hidden="true"></i> Credly
+                        </a>
                     </div>
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <div class="skill-card h-100">
-                            <strong>Bancos de Dados:</strong> MySQL, PostgreSQL, DynamoDB, MongoDB, SQLite
-                        </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="portrait-frame">
+                        <img src="src/assets/images/profile.png" alt="Retrato de Danilo Pereira de Lima" width="448" height="448">
                     </div>
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <div class="skill-card h-100">
-                            <strong>Cloud & DevOps:</strong> AWS (EC2, S3, Lambda, etc.), Docker, Git, GitHub Actions, WSL
+                    <div class="hero-facts">
+                        <div class="fact-box">
+                            <span class="fact-label" data-i18n="hero.fact1Label">Atuação Atual</span>
+                            <span class="fact-value" data-i18n="hero.fact1Value">Grupo Fleury · CES</span>
                         </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <div class="skill-card h-100">
-                            <strong>Data Science & IoT:</strong> TensorFlow, Pandas, NumPy, Scikit-learn, Matplotlib, Jupyter, ESP32, Arduino, Raspberry Pi
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <div class="skill-card h-100">
-                            <strong>Outras Ferramentas e Conhecimentos:</strong> Figma, Jira, Redes (TCP/IP, etc.), Virtualização (VirtualBox, VMware), Sistemas Operacionais (Linux, Windows)
+                        <div class="fact-box">
+                            <span class="fact-label" data-i18n="hero.fact2Label">Objetivo</span>
+                            <span class="fact-value" data-i18n="hero.fact2Value">Red / Blue / Purple</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Certificados -->
-        <section id="certificates" class="education py-4">
+        <!-- About -->
+        <section id="about" class="section">
             <div class="container">
-                <h2><i class="fas fa-certificate"></i> Certificados</h2>
-                <ul class="education-list list-group list-group-flush">
-                    <li class="list-group-item">Desenvolvedor Front-End (Centro Paula Souza)</li>
-                    <li class="list-group-item">Desenvolvedor Back-End (Centro Paula Souza)</li>
-                    <li class="list-group-item">Desenvolvedor para Dispositivos Móveis (Centro Paula Souza)</li>
-                    <li class="list-group-item">Python Essentials (Cisco / Python Institute)</li>
-                    <li class="list-group-item">Generative AI Foundations (AWS)</li>
-                    <li class="list-group-item">Cloud Computing Foundations (AWS e Google)</li>
-                </ul>
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-kicker" data-i18n="about.kicker">Perfil</span>
+                        <h2 class="section-title" data-i18n="about.title">Da engenharia de software à segurança da informação</h2>
+                    </div>
+                </div>
+
+                <div class="about-grid reveal">
+                    <div class="about-prose">
+                        <p data-i18n-html="about.p1">
+                            Sou formado no CST em <strong>Desenvolvimento de Software Multiplataforma</strong> pela <strong>FATEC Itaquera</strong> (disciplinas e relatório final de estágio concluídos; colação de grau prevista para abril/2027) e atuo como <strong>Analista de Segurança da Informação (CLT)</strong> no <strong>Centro de Excelência de Segurança (CES)</strong> do Grupo Fleury.
+                        </p>
+                        <p data-i18n-html="about.p2">
+                            No dia a dia corporativo, trabalho na interface entre governança de SI, indicadores de risco e controles em Microsoft 365 — garantindo visibilidade para auditorias, gestão de acessos e cultura de segurança. Fora do expediente, construo automações em Python e workflows locais de IA com foco em privacidade, controle de dados e boas práticas de segurança de APIs.
+                        </p>
+                        <p data-i18n-html="about.p3">
+                            Meu objetivo de médio prazo é aprofundar a atuação técnica em operações de <strong>Cybersecurity</strong> (Red Team, Blue Team ou Purple Team), conectando minha base de desenvolvimento e sistemas ao universo defensivo e ofensivo.
+                        </p>
+                    </div>
+
+                    <aside class="focus-panel">
+                        <h3 data-i18n="about.panelTitle">Frentes de atuação</h3>
+                        <ul class="focus-list">
+                            <li>
+                                <i class="fas fa-shield-halved" aria-hidden="true"></i>
+                                <span data-i18n="about.focus1">Governança de SI em Microsoft 365 (Entra ID, Purview, Power Platform e SharePoint).</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                                <span data-i18n="about.focus2">KPIs/KRIs de segurança, auditorias internas, governança documental e conscientização.</span>
+                            </li>
+                            <li>
+                                <i class="fab fa-python" aria-hidden="true"></i>
+                                <span data-i18n="about.focus3">Automação modular em Python (FastAPI, Pydantic, SQLite WAL, CLIs locais).</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-network-wired" aria-hidden="true"></i>
+                                <span data-i18n="about.focus4">IA local aplicada: Ollama, RAG (pgvector), MCP, agentes e FinOps/governança de IA.</span>
+                            </li>
+                        </ul>
+                    </aside>
+                </div>
             </div>
         </section>
 
-        <!-- Experiência Profissional -->
-        <section id="experience" class="experience py-4">
+        <!-- Experience -->
+        <section id="experience" class="section">
             <div class="container">
-                <h2><i class="fas fa-briefcase"></i> Experiência Profissional</h2>
-                <div class="row g-4">
-                    <div class="col-12 col-md-6">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h3 class="card-title">FERRUGEM GAMES - ASSISTÊNCIA TÉCNICA</h3>
-                                <p class="date mb-1"><i class="far fa-calendar-alt"></i> 07/2012 - 05/2025</p>
-                                <p class="position mb-2">Técnico de Informática</p>
-                                <ul>
-                                    <li>Manutenção de Micros, Videogames</li>
-                                    <li>Vendas</li>
-                                    <li>Suporte técnico a clientes</li>
-                                    <li>Consultoria</li>
-                                </ul>
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-kicker" data-i18n="exp.kicker">Trajetória</span>
+                        <h2 class="section-title" data-i18n="exp.title">Experiência Profissional</h2>
+                        <p class="section-subtitle" data-i18n="exp.subtitle">
+                            Progressão contínua dentro do Centro de Excelência de Segurança (CES) do Grupo Fleury.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline reveal">
+                    <article class="timeline-item is-current">
+                        <div class="timeline-top">
+                            <div>
+                                <h3 class="timeline-role" data-i18n="exp.role1">Analista de Segurança da Informação</h3>
+                                <p class="timeline-org" data-i18n-html="exp.org1"><strong>Grupo Fleury</strong> · Centro de Excelência de Segurança (CES)</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="status-badge is-done" data-i18n="exp.badgeCurrent">Atual · CLT</span>
+                                <span class="date-chip" data-i18n="exp.date1">Dez/2026 – Atual</span>
                             </div>
                         </div>
+                        <p data-i18n="exp.desc1">
+                            Efetivado após período de estágio para dar continuidade e escala às frentes de governança de Segurança da Informação em ambiente corporativo Microsoft 365.
+                        </p>
+                        <ul class="timeline-points">
+                            <li data-i18n="exp.p1a">Estruturação e evolução de painéis gerenciais de indicadores de SI (KPIs e KRIs) para tomada de decisão.</li>
+                            <li data-i18n="exp.p1b">Apoio técnico a auditorias de Segurança da Informação, evidências e governança documental.</li>
+                            <li data-i18n="exp.p1c">Atuação contínua em gestão de acessos (IAM), Entra ID, Purview e iniciativas de conscientização em SI.</li>
+                        </ul>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-top">
+                            <div>
+                                <h3 class="timeline-role" data-i18n="exp.role2">Estagiário em Segurança da Informação</h3>
+                                <p class="timeline-org" data-i18n-html="exp.org2"><strong>Grupo Fleury</strong> · Centro de Excelência de Segurança (CES)</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="date-chip" data-i18n="exp.date2">Mar/2026 – Nov/2026 · ~1.056h</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-points">
+                            <li data-i18n="exp.p2a">Apoio operacional às campanhas de conscientização e cultura de Segurança da Informação.</li>
+                            <li data-i18n="exp.p2b">Organização de controles, fluxos e documentação em SharePoint, Teams, Excel e Power Platform.</li>
+                            <li data-i18n="exp.p2c">Suporte ao acompanhamento de KPIs/KRIs, auditorias e rotinas de revisão de acessos.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-kicker" data-i18n="proj.kicker">Destaques Recentes</span>
+                        <h2 class="section-title" data-i18n="proj.title">Projetos &amp; Estudos em Foco</h2>
+                        <p class="section-subtitle" data-i18n="proj.subtitle">
+                            Iniciativas voltadas a segurança de APIs, automação local em Python e privacidade com LLMs offline.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="featured-grid reveal">
+                    <!-- LocalAI Gateway -->
+                    <article class="project-card">
+                        <div class="project-media">
+                            <img src="src/assets/images/localai-gateway.jpg" alt="Arquitetura visual do projeto LocalAI Gateway" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top-row">
+                                <span class="project-category" data-i18n="proj.localai.cat">Segurança &amp; IA</span>
+                                <span class="status-badge is-wip" data-i18n="proj.statusWip">Em estudo / construção</span>
+                            </div>
+                            <h3 data-i18n="proj.localai.title">LocalAI Gateway</h3>
+                            <p class="project-summary" data-i18n="proj.localai.summary">
+                                API em FastAPI + Pydantic + PostgreSQL/pgvector em Docker, integrando RAG, MCP, Webhooks/WebSockets e controles de segurança baseados no OWASP API Top 10.
+                            </p>
+                            <div class="tag-row">
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">pgvector</span>
+                                <span class="tag">MCP</span>
+                                <span class="tag">OWASP</span>
+                            </div>
+                            <div class="project-foot">
+                                <a href="src/pages/localai-gateway.html" class="btn btn-ghost">
+                                    <span data-i18n="proj.viewCase">Ver arquitetura</span>
+                                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Media Pipeline -->
+                    <article class="project-card">
+                        <div class="project-media">
+                            <img src="src/assets/images/media-pipeline.jpg" alt="Arquitetura visual do Pipeline de Inventário e Otimização de Mídia" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top-row">
+                                <span class="project-category" data-i18n="proj.media.cat">Python &amp; Automação</span>
+                                <span class="status-badge is-done" data-i18n="proj.statusLocal">Concluído · Uso local</span>
+                            </div>
+                            <h3 data-i18n="proj.media.title">Pipeline de Inventário e Otimização de Mídia</h3>
+                            <p class="project-summary" data-i18n="proj.media.summary">
+                                CLI modular em Python com SQLite (modo WAL), inspeção via ffprobe e processamento local para catalogação segura e transcodificação AV1 acelerada por GPU.
+                            </p>
+                            <div class="tag-row">
+                                <span class="tag">Python</span>
+                                <span class="tag">SQLite WAL</span>
+                                <span class="tag">ffprobe</span>
+                                <span class="tag">AV1 GPU</span>
+                            </div>
+                            <div class="project-foot">
+                                <a href="src/pages/media-pipeline.html" class="btn btn-ghost">
+                                    <span data-i18n="proj.viewCase">Ver arquitetura</span>
+                                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Offline AI/OCR Workflow -->
+                    <article class="project-card">
+                        <div class="project-media">
+                            <img src="src/assets/images/offline-ocr.jpg" alt="Arquitetura visual do Workflow Offline de IA e OCR" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-top-row">
+                                <span class="project-category" data-i18n="proj.ocr.cat">IA Local &amp; Privacidade</span>
+                                <span class="status-badge is-done" data-i18n="proj.statusLocal">Concluído · Uso local</span>
+                            </div>
+                            <h3 data-i18n="proj.ocr.title">Workflow Offline de IA &amp; OCR</h3>
+                            <p class="project-summary" data-i18n="proj.ocr.summary">
+                                Integração local entre Ollama, Model Context Protocol (MCP) e Obsidian para indexação, extração de texto e organização documental sem envio de dados à nuvem.
+                            </p>
+                            <div class="tag-row">
+                                <span class="tag">Ollama</span>
+                                <span class="tag">MCP</span>
+                                <span class="tag">OCR</span>
+                                <span class="tag">Obsidian</span>
+                            </div>
+                            <div class="project-foot">
+                                <a href="src/pages/offline-ocr.html" class="btn btn-ghost">
+                                    <span data-i18n="proj.viewCase">Ver arquitetura</span>
+                                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="archive-banner reveal">
+                    <p data-i18n="proj.bannerText">
+                        Quer explorar os projetos anteriores de Java/Spring Boot, Kotlin, AWS, IoT e Mobile?
+                    </p>
+                    <a href="src/pages/projects.html" class="btn btn-secondary btn-sm">
+                        <i class="fas fa-folder-open" aria-hidden="true"></i>
+                        <span data-i18n="proj.bannerCta">Abrir arquivo completo (12 projetos)</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-kicker" data-i18n="skills.kicker">Competências</span>
+                        <h2 class="section-title" data-i18n="skills.title">Stack &amp; Ecossistema Técnico</h2>
+                        <p class="section-subtitle" data-i18n="skills.subtitle">
+                            Organizado por domínio de atuação atual, mantendo a base de cloud, IoT e front-end em segundo plano.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="skills-grid reveal">
+                    <article class="skill-group">
+                        <div class="skill-group-header">
+                            <i class="fas fa-shield-halved" aria-hidden="true"></i>
+                            <h3 data-i18n="skills.s1Title">Segurança &amp; Governança</h3>
+                        </div>
+                        <p data-i18n="skills.s1Desc">Frentes corporativas de SI combinadas com estudo aplicado de segurança defensiva e de APIs.</p>
+                        <div class="tag-row">
+                            <span class="tag">Governança de SI</span>
+                            <span class="tag">Auditoria</span>
+                            <span class="tag">KPIs / KRIs</span>
+                            <span class="tag">Conscientização</span>
+                            <span class="tag">IAM</span>
+                            <span class="tag">OWASP API Top 10</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-group">
+                        <div class="skill-group-header">
+                            <i class="fas fa-building-shield" aria-hidden="true"></i>
+                            <h3 data-i18n="skills.s2Title">Microsoft 365 Corporativo</h3>
+                        </div>
+                        <p data-i18n="skills.s2Desc">Plataforma central de identidade, proteção de dados, automação e governança.</p>
+                        <div class="tag-row">
+                            <span class="tag">Entra ID</span>
+                            <span class="tag">Microsoft Purview</span>
+                            <span class="tag">Power Platform</span>
+                            <span class="tag">SharePoint</span>
+                            <span class="tag">Teams</span>
+                            <span class="tag">Excel</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-group">
+                        <div class="skill-group-header">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+                            <h3 data-i18n="skills.s3Title">Desenvolvimento &amp; Dados</h3>
+                        </div>
+                        <p data-i18n="skills.s3Desc">Automação, APIs REST tipadas, bancos relacionais/NoSQL e infraestrutura em containers.</p>
+                        <div class="tag-row">
+                            <span class="tag">Python</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">Pydantic</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">Kotlin / Spring Boot</span>
+                            <span class="tag">C</span>
+                            <span class="tag">REST APIs</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">SQLite</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Git</span>
+                            <span class="tag">Linux / Windows</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-group">
+                        <div class="skill-group-header">
+                            <i class="fas fa-brain" aria-hidden="true"></i>
+                            <h3 data-i18n="skills.s4Title">IA Aplicada &amp; Local</h3>
+                        </div>
+                        <p data-i18n="skills.s4Desc">LLMs locais, recuperação semântica, integração via protocolos abertos e governança de custos.</p>
+                        <div class="tag-row">
+                            <span class="tag">Ollama (LLMs locais)</span>
+                            <span class="tag">RAG (pgvector)</span>
+                            <span class="tag">MCP</span>
+                            <span class="tag">Agentes</span>
+                            <span class="tag">FinOps de IA</span>
+                            <span class="tag">Governança de IA</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="foundation-strip reveal">
+                    <span class="foundation-label" data-i18n="skills.baseLabel">Base anterior</span>
+                    <div class="tag-row">
+                        <span class="tag">AWS (EC2, S3, Lambda, RDS, IAM)</span>
+                        <span class="tag">IoT (ESP32, Arduino, MQTT)</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">React</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Portfólio -->
-        <section id="portfolio" class="portfolio py-4">
+        <!-- Education, Certificates & Roadmap -->
+        <section id="education" class="section">
             <div class="container">
-                <h2><i class="fas fa-folder-open"></i> Portfólio de Projetos</h2>
-                <p>Confira alguns dos projetos que desenvolvi durante minha jornada acadêmica e profissional.</p>
-                <a href="src/pages/projects.html" class="btn">
-                    <i class="fas fa-folder-open"></i> Ver Portfólio de Projetos
-                </a>
+                <div class="section-head reveal">
+                    <div>
+                        <span class="section-kicker" data-i18n="edu.kicker">Credenciais</span>
+                        <h2 class="section-title" data-i18n="edu.title">Formação, Certificados &amp; Próximas Metas</h2>
+                    </div>
+                </div>
+
+                <div class="credentials-grid reveal">
+                    <article class="credential-card">
+                        <h3><i class="fas fa-graduation-cap" aria-hidden="true"></i> <span data-i18n="edu.academicTitle">Formação Acadêmica</span></h3>
+                        <p class="edu-degree" data-i18n="edu.degree">CST em Desenvolvimento de Software Multiplataforma (DSM)</p>
+                        <p class="edu-school" data-i18n="edu.school">FATEC Itaquera · Faculdade de Tecnologia de Itaquera</p>
+                        <p class="edu-note" data-i18n="edu.note">
+                            Todas as disciplinas concluídas e relatório final de estágio aprovado. Aguardando apenas a colação de grau, prevista para abril/2027.
+                        </p>
+
+                        <div class="roadmap-list">
+                            <h3 style="margin-bottom:0.2rem;"><i class="fas fa-compass" aria-hidden="true"></i> <span data-i18n="edu.roadmapTitle">Próximos passos &amp; estudos</span></h3>
+                            <div class="roadmap-item">
+                                <i class="fas fa-arrow-trend-up" aria-hidden="true"></i>
+                                <span data-i18n-html="edu.roadmap1">Preparação para a certificação <strong>CompTIA Security+</strong>.</span>
+                            </div>
+                            <div class="roadmap-item">
+                                <i class="fas fa-arrow-trend-up" aria-hidden="true"></i>
+                                <span data-i18n-html="edu.roadmap2"><strong>Pós-graduação remota</strong> em Cybersecurity.</span>
+                            </div>
+                            <div class="roadmap-item">
+                                <i class="fas fa-arrow-trend-up" aria-hidden="true"></i>
+                                <span data-i18n-html="edu.roadmap3">Evolução prática para operações de <strong>Red, Blue ou Purple Team</strong>.</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="credential-card">
+                        <h3><i class="fas fa-certificate" aria-hidden="true"></i> <span data-i18n="edu.certsTitle">Certificados &amp; Cursos</span></h3>
+                        <ul class="cert-list">
+                            <li class="cert-item">
+                                <span class="cert-name">Formação em Cyber Segurança – Nivelamento</span>
+                                <span class="cert-issuer">SOFTEX / Hackers do Bem</span>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-name">Python Essentials</span>
+                                <span class="cert-issuer">Cisco / Python Institute</span>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-name">Generative AI Foundations</span>
+                                <span class="cert-issuer">AWS</span>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-name">Cloud Computing Foundations</span>
+                                <span class="cert-issuer">AWS &amp; Google</span>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-name">Desenvolvedor Back-End</span>
+                                <span class="cert-issuer">Centro Paula Souza</span>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-name">Desenvolvedor Front-End</span>
+                                <span class="cert-issuer">Centro Paula Souza</span>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-name">Desenvolvedor para Dispositivos Móveis</span>
+                                <span class="cert-issuer">Centro Paula Souza</span>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-name">Fundamentos de Lógica de Programação</span>
+                                <span class="cert-issuer">Fundação Bradesco</span>
+                            </li>
+                        </ul>
+
+                        <div style="margin-top:1.35rem;">
+                            <a href="https://www.credly.com/users/danilo-lima.c5d77b2c/badges" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                                <i class="fas fa-award" aria-hidden="true"></i>
+                                <span data-i18n="edu.credly">Ver badges no Credly</span>
+                                <i class="fas fa-arrow-up-right-from-square" style="font-size:0.75rem;" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
-        
-        <!-- Contato -->
-        <section id="contact" class="contact py-4">
-            <div class="container text-center">
-                <h2><i class="fas fa-envelope"></i> Contato</h2>
-                <p>Sinta-se à vontade para entrar em contato comigo para oportunidades de trabalho, projetos ou qualquer outra dúvida.</p>
-                <div class="d-flex justify-content-center gap-3">
-                    <a href="mailto:danilo.lima60@fatec.sp.gov.br" class="btn"><i class="fas fa-envelope"></i> Enviar E-mail</a>
-                    <a href="https://linkedin.com/in/danilo-lima-740165123" target="_blank" class="btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-box reveal">
+                    <span class="section-kicker" data-i18n="contact.kicker">Contato</span>
+                    <h2 data-i18n="contact.title">Vamos conversar sobre Segurança, Python ou IA aplicada</h2>
+                    <p data-i18n="contact.text">
+                        Aberto a conexões profissionais, troca técnica sobre governança de SI, operações de Cybersecurity, automação e arquiteturas locais de IA.
+                    </p>
+
+                    <div class="email-pill">
+                        <i class="fas fa-envelope" style="color:var(--accent);" aria-hidden="true"></i>
+                        <span>danilo.lima.dev@hotmail.com</span>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a href="mailto:danilo.lima.dev@hotmail.com" class="btn btn-primary">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            <span data-i18n="contact.emailBtn">Enviar E-mail</span>
+                        </a>
+                        <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="danilo.lima.dev@hotmail.com">
+                            <i class="fas fa-copy" aria-hidden="true"></i>
+                            <span data-i18n="contact.copyBtn">Copiar e-mail</span>
+                        </button>
+                        <a href="https://www.linkedin.com/in/danilo-lima-740165123" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+
+                    <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Rodapé -->
-    <footer class="main-footer py-3">
-        <div class="container text-center">
-            <p>&copy; 2025</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span data-i18n="footer.rights">&copy; 2026 Danilo Pereira de Lima.</span>
+            <span data-i18n="footer.note">Feito com HTML, CSS e JS puros · PT-BR / EN</span>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="src/js/i18n.js"></script>
+    <script src="src/js/main.js"></script>
 </body>
 </html>
